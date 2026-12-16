@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/goolge82/LeetCode/tree/master/0001-two-sum) |
 | [0209-minimum-size-subarray-sum](https://github.com/goolge82/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0485-max-consecutive-ones](https://github.com/goolge82/LeetCode/tree/master/0485-max-consecutive-ones) |
 | [1004-max-consecutive-ones-iii](https://github.com/goolge82/LeetCode/tree/master/1004-max-consecutive-ones-iii) |
@@ -61,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/goolge82/LeetCode/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/goolge82/LeetCode/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
