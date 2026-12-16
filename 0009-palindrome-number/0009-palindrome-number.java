@@ -1,22 +1,30 @@
 class Solution {
     public boolean isPalindrome(int x) {
 
-        int temp=x;
-        int sum=0;
-        int reminder;
+        String s=String.valueOf(x);
 
-        while(x>0){
+        int left=0;
+        int right=s.length()-1;
 
-            reminder=x%10;
-            sum=(sum*10)+reminder;
-            x=x/10;
+        boolean r=true;
+
+        while(left<right){
+
+            if(s.charAt(left)!=s.charAt(right)){
+                r=false;
+                break;
+            }
+
+            left++;
+            right--;
         }
-if(sum==temp){
-    return true;
-}
-else{
-    return false;
-}
+
+        if(r){
+            return true;
+        }
+        else{
+            return false;
+        }
         
     }
 }
